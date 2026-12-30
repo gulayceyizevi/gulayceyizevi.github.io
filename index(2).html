@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gülay Çeyiz Evi | Nakış · Piko · Perde · Çeyiz</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            sand: '#F2ECE4',
+            gold: {
+              DEFAULT: '#C5A059',
+              dark: '#A88642',
+              light: '#E3C993',
+            },
+            ink: '#1F1D1A',
+            muted: '#6B655E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Arial', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Yavru agzi gecisli arka plan */
+    body { background: linear-gradient(180deg, #FFF3EE 0%, #FFDFD3 50%, #FFF0EA 100%) !important; }
+    header { background-color: rgba(255, 241, 235, 0.92) !important; }
+    #ana-sayfa { background: linear-gradient(180deg, #FFF3EE 0%, #FFD9CB 100%) !important; }
+    #magazamiz { background: #FFE6DC !important; }
+    #iletisim { background: transparent !important; }
+  </style>
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+
+  <!-- =========================================================================
+       ÜST MENÜ (Sticky, Yarı Saydam Krem)
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-sand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Sol Logo Alanı -->
+      <a href="#ana-sayfa" class="flex flex-col leading-none group">
+        <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-ink">
+          Gülay Çeyiz Evi
+        </span>
+        <span class="text-[10px] tracking-[0.22em] text-muted uppercase mt-1">
+          NAKIŞ · PİKO · PERDE · ÇEYİZ
+        </span>
+      </a>
+
+      <!-- Orta Menü Linkleri (Masaüstü) -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink/80">
+        <a href="#ana-sayfa" class="hover:text-gold-dark transition-colors">Ana Sayfa</a>
+        <a href="#urunler" class="hover:text-gold-dark transition-colors">Ürünler</a>
+        <a href="#magazamiz" class="hover:text-gold-dark transition-colors">Mağazamız</a>
+        <a href="#iletisim" class="hover:text-gold-dark transition-colors">İletişim</a>
+      </nav>
+
+      <!-- Sağ WhatsApp Butonu -->
+      <div class="flex items-center gap-2">
+        <a
+          id="headerWaBtn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-ink hover:bg-ink/90 text-cream text-xs sm:text-sm font-medium px-4 sm:px-5 py-2.5 rounded-full transition-all shadow-sm"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp İletişim</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobil Menü Linkleri -->
+    <nav class="md:hidden border-t border-sand/70 bg-cream/95 px-4 py-2 flex items-center justify-center gap-5 text-xs font-medium text-ink/80">
+      <a href="#ana-sayfa" class="hover:text-gold-dark transition-colors">Ana Sayfa</a>
+      <a href="#urunler" class="hover:text-gold-dark transition-colors">Ürünler</a>
+      <a href="#magazamiz" class="hover:text-gold-dark transition-colors">Mağazamız</a>
+      <a href="#iletisim" class="hover:text-gold-dark transition-colors">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- =========================================================================
+       HERO / GİRİŞ BÖLÜMÜ (Ortalanmış, Ferah ve Zarif)
+       ========================================================================= -->
+  <section id="ana-sayfa" class="relative py-20 sm:py-28 lg:py-32 px-4 sm:px-6 text-center bg-gradient-to-b from-cream via-cream to-sand/40 border-b border-sand/60">
+    <div class="max-w-3xl mx-auto">
+      <!-- İnce Kenarlıklı Rozet -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-gold-light/70 text-gold-dark text-xs sm:text-sm font-medium shadow-sm mb-8">
+        <span>✨ Özel Tasarım &amp; Kaliteli Ev Tekstili</span>
+      </div>
+
+      <!-- Büyük Başlık -->
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.25rem] font-semibold text-ink tracking-tight leading-tight">
+        Gülay Çeyiz Evi
+      </h1>
+
+      <!-- Açıklama -->
+      <p class="mt-6 text-base sm:text-lg text-muted max-w-2xl mx-auto leading-relaxed">
+        Nakış, Piko, Havlu, Perde ve Çeyiz Sandıklarında Zarafetin Adresi. Hayalinizdeki çeyiz hazırlıkları için özenle seçilmiş koleksiyonlarımızı inceleyin.
+      </p>
+
+      <!-- Aşağı İndirici İkon Buton -->
+      <div class="mt-10 flex items-center justify-center gap-4">
+        <a
+          href="#urunler"
+          aria-label="Ürünleri İncele"
+          class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-ink text-cream hover:bg-gold-dark transition-colors shadow-md"
+        >
+          <i data-lucide="arrow-down" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       ÜRÜNLER BÖLÜMÜ
+       ========================================================================= -->
+  <main id="urunler" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+    <!-- Bölüm Başlığı -->
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <p class="text-xs uppercase tracking-[0.22em] text-gold-dark font-semibold mb-2">Koleksiyonumuz</p>
+      <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Seçkin Çeyiz Ürünleri</h2>
+    </div>
+
+    <!-- Kategori Filtre Butonları (Pill Şeklinde) -->
+    <div id="filterBar" class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-10"></div>
+
+    <!-- Ürün Kartları (Modal/Lightbox YOK, Fotoğraflar Doğrudan Kart Üstünde) -->
+    <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-6"></div>
+  </main>
+
+  <!-- =========================================================================
+       MAĞAZAMIZ BÖLÜMÜ
+       ========================================================================= -->
+  <section id="magazamiz" class="bg-sand/40 border-y border-sand py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs uppercase tracking-[0.22em] text-gold-dark font-semibold mb-2">Bizi Ziyaret Edin</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Mağazamız</h2>
+        <p class="mt-2 text-sm sm:text-base text-muted">
+          Ürünlerimizi yakından görmek ve özel siparişleriniz için mağazamıza bekliyoruz.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white rounded-2xl border border-sand overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] w-full bg-sand overflow-hidden">
+            <img
+              src="images/magaza-dis.jpg"
+              alt="Mağaza Dış Cephe"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div class="p-4 sm:p-5">
+            <span class="text-[11px] uppercase tracking-wider text-gold-dark font-semibold">Gülay Çeyiz Evi</span>
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink mt-1">Mağaza Dış Cephe</h3>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-sand overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] w-full bg-sand overflow-hidden">
+            <img
+              src="images/magaza-ic.jpg"
+              alt="Mağaza İç Görünüm"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div class="p-4 sm:p-5">
+            <span class="text-[11px] uppercase tracking-wider text-gold-dark font-semibold">Gülay Çeyiz Evi</span>
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink mt-1">Mağaza İç Görünüm</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       İLETİŞİM & FOOTER BÖLÜMÜ
+       ========================================================================= -->
+  <footer id="iletisim" class="bg-cream pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl border border-sand p-6 sm:p-10 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <!-- Marka -->
+        <div>
+          <h3 class="font-serif text-2xl font-semibold text-ink">Gülay Çeyiz Evi</h3>
+          <p class="text-[11px] tracking-[0.2em] text-gold-dark uppercase mt-1">Nakış · Piko · Perde · Çeyiz</p>
+          <p class="text-sm text-muted mt-4 leading-relaxed">
+            Zarafet ve el emeğiyle hazırlanmış çeyiz ürünlerimiz hakkında bilgi ve sipariş için bize her zaman ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <!-- Adres & Telefon -->
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-full bg-sand flex items-center justify-center shrink-0 text-gold-dark">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wider text-muted font-semibold">Adres</p>
+              <p id="footerAdres" class="whitespace-pre-line text-sm text-ink mt-0.5 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-full bg-sand flex items-center justify-center shrink-0 text-gold-dark">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wider text-muted font-semibold">Telefon</p>
+              <a id="footerTelLink" href="#" class="text-sm font-semibold text-ink hover:text-gold-dark transition-colors mt-0.5 inline-block"></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp Yönlendirme -->
+        <div class="flex flex-col items-start md:items-end justify-between gap-4">
+          <div class="md:text-right">
+            <p class="text-xs uppercase tracking-wider text-muted font-semibold">Hızlı İletişim</p>
+            <p class="text-sm text-ink mt-1">Ürün fiyat ve stok bilgisi için hemen yazın.</p>
+          </div>
+          <a
+            id="footerWaBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-6 py-3 rounded-full transition-all shadow-sm w-full sm:w-auto"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp'tan Yazın</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-sand flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
+        <p>© 2026 Gülay Çeyiz Evi. Tüm hakları saklıdır.</p>
+        <p>El Emeği &amp; Zarafet</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       SAĞ ALTTA SABİT "WHATSAPP DESTEK" BUTONU
+       ========================================================================= -->
+  <a
+    id="floatWaBtn"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-5 py-3 rounded-full shadow-lg transition-all"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span>WhatsApp Destek</span>
+  </a>
+
+  <!-- =========================================================================
+       JAVASCRIPT: AYARLAR, ÜRÜNLER VE FİLTRELEME
+       ========================================================================= -->
+  <script>
+    // =========================================================================
+    // AYARLAR — Telefon numaranızı ve adresinizi sadece buradan güncelleyin.
+    // =========================================================================
+    const AYARLAR = {
+      whatsappNumara: "905546793255", // Ülke kodu ile, başında + veya 0 olmadan yazın.
+      gorunenTelefon: "0554 679 32 55",
+      adres: "Gülay Çeyiz Evi\nMerkez Mah. Mimar Sinan Cad. 6/A\nPursaklar/Ankara"
+    };
+
+    // 14 Ürün Fotoğrafı ve Kategorileri
+    const URUNLER = [
+      { ad: "Krem Gold Kadife 3'lü Çeyiz Sandığı", kat: "Çeyiz Sandıkları", img: "images/6.jpg" },
+      { ad: "Bordo Kadife 3'lü Çeyiz Sandığı", kat: "Çeyiz Sandıkları", img: "images/7.jpg" },
+      { ad: "Beyaz Kapitone 3'lü Çeyiz Sandığı", kat: "Çeyiz Sandıkları", img: "images/8.jpg" },
+      { ad: "Haki Yeşil Fonlu Beyaz Tül Perde", kat: "Perde", img: "images/9.jpg" },
+      { ad: "Kırmızı Çiçekli İnci Detaylı Namaz Örtüsü", kat: "Dantel & Kumaş", img: "images/3.jpg" },
+      { ad: "İşlemeli Bohça & Seccade Takımı (1)", kat: "Seccade & Bohça", img: "images/4.jpg" },
+      { ad: "İşlemeli Bohça & Seccade Takımı (2)", kat: "Seccade & Bohça", img: "images/5.jpg" },
+      { ad: "Bej Gül Desenli Nevresim Kumaşı", kat: "Nevresim & Pike", img: "images/11.jpg" },
+      { ad: "Krem Kahve Motifli Nevresim Kumaşı", kat: "Nevresim & Pike", img: "images/22.jpg" },
+      { ad: "Krem Yeşil Çiçekli Nevresim Kumaşı", kat: "Nevresim & Pike", img: "images/33.jpg" },
+      { ad: "Bebek & Çocuk Nevresim / Çeyiz Seti", kat: "Bebek & Çocuk", img: "images/44.jpg" },
+      { ad: "Kapitone Yatak Örtüsü Takımı", kat: "Nevresim & Pike", img: "images/55.jpg" },
+      { ad: "Çocuk Battaniye & Yatak Seti", kat: "Bebek & Çocuk", img: "images/132.jpg" },
+      { ad: "Dantel İşlemeli Masa & Çeyiz Örtüsü", kat: "Dantel & Kumaş", img: "images/433.jpg" }
+    ];
+
+    const KATEGORILER = [
+      "Tümü",
+      "Çeyiz Sandıkları",
+      "Seccade & Bohça",
+      "Nevresim & Pike",
+      "Perde",
+      "Bebek & Çocuk",
+      "Dantel & Kumaş"
+    ];
+
+    let aktifKategori = "Tümü";
+
+    function createWaLink(mesaj) {
+      return `https://wa.me/${AYARLAR.whatsappNumara}?text=${encodeURIComponent(mesaj)}`;
+    }
+
+    // Genel iletişim bağlantılarını doldur
+    const genelWa = createWaLink("Merhaba, Gülay Çeyiz Evi ürünleri hakkında bilgi almak istiyorum.");
+    const telHref = `tel:${AYARLAR.gorunenTelefon.replace(/\s+/g, "")}`;
+
+    document.getElementById("headerWaBtn").href = genelWa;
+    document.getElementById("footerWaBtn").href = genelWa;
+    document.getElementById("floatWaBtn").href = genelWa;
+    document.getElementById("footerAdres").textContent = AYARLAR.adres;
+
+    const footerTelLink = document.getElementById("footerTelLink");
+    footerTelLink.href = telHref;
+    footerTelLink.textContent = AYARLAR.gorunenTelefon;
+
+    const filterBar = document.getElementById("filterBar");
+    const productGrid = document.getElementById("productGrid");
+
+    // Kategori filtre butonlarını oluştur
+    function renderFilters() {
+      filterBar.innerHTML = KATEGORILER.map((kat) => {
+        const isActive = kat === aktifKategori;
+        const classes = isActive
+          ? "bg-ink text-cream border-ink shadow-sm"
+          : "bg-white text-ink/80 border-sand hover:border-gold hover:text-ink";
+        return `
+          <button
+            type="button"
+            onclick="selectCategory('${kat.replace(/'/g, "\\'")}')"
+            class="px-4 py-2 rounded-full border text-xs sm:text-sm font-medium transition-all ${classes}"
+          >
+            ${kat}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(kat) {
+      aktifKategori = kat;
+      renderFilters();
+      renderProducts();
+    }
+
+    // Ürün kartlarını doğrudan fotoğraflı olarak (modalsız) oluştur
+    function renderProducts() {
+      const filtrelenen = aktifKategori === "Tümü"
+        ? URUNLER
+        : URUNLER.filter((u) => u.kat === aktifKategori);
+
+      productGrid.innerHTML = filtrelenen.map((urun) => {
+        const urunWa = createWaLink(`Merhaba, "${urun.ad}" ürünü hakkında bilgi almak istiyorum.`);
+        return `
+          <article class="bg-white rounded-2xl border border-sand overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-square w-full bg-sand overflow-hidden">
+              <img
+                src="${urun.img}"
+                alt="${urun.ad}"
+                class="w-full h-full object-cover block"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col flex-1">
+              <span class="inline-block self-start px-2.5 py-0.5 rounded-full bg-sand/70 text-[10px] sm:text-[11px] font-medium text-gold-dark">
+                ${urun.kat}
+              </span>
+              <h3 class="font-serif text-sm sm:text-base font-semibold text-ink leading-snug mt-2 mb-3">
+                ${urun.ad}
+              </h3>
+              <a
+                href="${urunWa}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-auto inline-flex items-center justify-center gap-1.5 w-full py-2 px-3 rounded-xl bg-ink hover:bg-emerald-600 text-cream text-xs font-semibold transition-colors"
+              >
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span>WhatsApp Bilgi</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Başlangıç
+    renderFilters();
+    renderProducts();
+  </script>
+</body>
+</html>
